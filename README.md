@@ -2,7 +2,7 @@
 
 ## About the Product
 
-| <img src="OUTPUTS/V1.0/333156.webp" alt="3x Soldered USB-C male connector breakout" width="500"> |
+| <img src="OUTPUTS/V1.1/333156.webp" alt="3x Soldered USB-C male connector breakout" width="500"> |
 | :----------------------------------------------------------: |
 
 The USB-C Male Connector Breakout puts a USB-C plug on a small board and brings its contacts out to two 5-pin headers. You plug it straight into a USB-C port and reach VUSB, GND and the signal lines on a breadboard or in your own wiring, without cutting up a cable.
